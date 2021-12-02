@@ -19,3 +19,5 @@
 You should receive a confirmation that the Device was added to you account.
 
 **Now you can use XiaoMiToolV2 to proceed with the unlocking.**
+
+For windows users you can use the official app : https://en.miui.com/unlock/
